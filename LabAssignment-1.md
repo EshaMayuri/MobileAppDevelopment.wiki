@@ -51,7 +51,7 @@ On successful registration takes user to home page.
 
 Should have buttons like Go to Home Page,help, settings etc.(You can have more as per your imagination to make the application look more interactive and better)and should navigate to different pages when user click on these respective buttons 
 
-Implemented a navigation menu to incorporate different options(i.e. buttons) on home page.
+Implemented a navigation menu to incorporate different options(i.e. buttons  to go to home page, help, setting and logout) on home  page on selection  of which user will be redirected to different pages.
 
 ![](https://github.com/EshaMayuri/MobileAppDevelopment/blob/master/LabAssignment-1/Documentation/10-NavMenu.png)
 
@@ -73,3 +73,12 @@ On selection of logout option:
 
 
 Try to implement different layout on different pages and clean code as well.
+
+Implemented different layouts like:
+Relative Layout
+Linear Layout
+Drawer Layout
+
+Link for source code:
+https://github.com/EshaMayuri/MobileAppDevelopment/tree/master/LabAssignment-1/Source/MyApplication/app
+
