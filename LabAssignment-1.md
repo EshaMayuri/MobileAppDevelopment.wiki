@@ -75,8 +75,11 @@ On selection of logout option:
 Try to implement different layout on different pages and clean code as well.
 
 Implemented different layouts like:
+
 Relative Layout
+
 Linear Layout
+
 Drawer Layout
 
 Link for source code:
