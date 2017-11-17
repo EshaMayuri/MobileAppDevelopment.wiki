@@ -36,6 +36,8 @@ _**Deadline: 11/17/2017**_
 
 ![](https://github.com/EshaMayuri/MobileAppDevelopment/blob/master/LabAssignment-2/Documentation/3-3.png)
 
+On selection of one of the items in the list view the user will be redirected to another activity where the corresponding news will be displayed.
+
 ![](https://github.com/EshaMayuri/MobileAppDevelopment/blob/master/LabAssignment-2/Documentation/3-4.png)
 
 4.One of the activities should work as a book recommender app which provides a list of books on the given topic. Get familiar with Google Books API from this link(OPTIONAL)
@@ -43,5 +45,7 @@ _**Deadline: 11/17/2017**_
 ![](https://github.com/EshaMayuri/MobileAppDevelopment/blob/master/LabAssignment-2/Documentation/4-1.png)
 
 ![](https://github.com/EshaMayuri/MobileAppDevelopment/blob/master/LabAssignment-2/Documentation/4-2.png)
+
+On selection of one of the items in the grid view the user will be redirected to another activity where the corresponding book details will be displayed.
 
 ![](https://github.com/EshaMayuri/MobileAppDevelopment/blob/master/LabAssignment-2/Documentation/4-3.png)
