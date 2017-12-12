@@ -7,7 +7,10 @@ _**Umkc Id - em7gh@mail.umkc.edu**_
 **ICE Tasks:**
 
 1. Add calendar to one of the pages of existing project
+
 2.Project it to Current existing date
+
+Date is displayed in dd/mm/yyyy as specified in tasks.
 
 ![](https://github.com/EshaMayuri/MobileAppDevelopment/blob/master/ICE7/Documentation/output-1.png)
 
