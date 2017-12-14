@@ -22,19 +22,33 @@ Note: All the topics and their related question are stored and retrieved on dema
 
 Below are the screenshots of the application:
 
+List of topics displayed on home page:(Question displayed will be stored in SQLite DB)
+
 ![](https://github.com/EshaMayuri/MobileAppDevelopment/blob/master/LabAssignment-3/Documentation/1-HomePage.png)
+
+On selection of one Topic:(The corresponding question be fetched from SQLite DB and will be read out using Text To Speech)
 
 ![](https://github.com/EshaMayuri/MobileAppDevelopment/blob/master/LabAssignment-3/Documentation/2-Question.png)
 
+On selection of start recording:
+
 ![](https://github.com/EshaMayuri/MobileAppDevelopment/blob/master/LabAssignment-3/Documentation/3-StartedRecording.png)
 
+On selection of stop recording:
+
 ![](https://github.com/EshaMayuri/MobileAppDevelopment/blob/master/LabAssignment-3/Documentation/4-StopRecording.png)
+
+Providing a file name( Speech to text ):
 
 ![](https://github.com/EshaMayuri/MobileAppDevelopment/blob/master/LabAssignment-3/Documentation/5-SavingFile.png)
 
 ![](https://github.com/EshaMayuri/MobileAppDevelopment/blob/master/LabAssignment-3/Documentation/6-FileSaved.png)
 
+On selection of play option:
+
 ![](https://github.com/EshaMayuri/MobileAppDevelopment/blob/master/LabAssignment-3/Documentation/7-PlayingRecording.png)
+
+File Stored on SD card:
 
 ![](https://github.com/EshaMayuri/MobileAppDevelopment/blob/master/LabAssignment-3/Documentation/8-FileInFolder.png)
 
